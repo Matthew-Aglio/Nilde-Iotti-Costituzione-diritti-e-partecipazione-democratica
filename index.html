@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'Assemblea Costituente - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>La Costituente, Nilde Iotti e l'Agenda 2030</h1>
+  <p>
+    Un viaggio nella nascita della Repubblica Italiana,
+    nel contributo delle Madri Costituenti
+    e nel legame tra i valori della Costituzione
+    e le sfide contemporanee dell'Agenda 2030.
+  </p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html" style="color: #ffd166;">Assemblea Costituente</a></li>
+    <li><a href="iotti.html">Nilde Iotti</a></li>
+    <li><a href="agenda.html">Agenda 2030</a></li>
+  </ul>
+</nav>
+
+<section id="costituente">
+  <h2>Sezione 1: L'Assemblea Costituente e la Rinascita d'Italia</h2>
+
+  <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=800" alt="Archivio Storico" class="main-image">
+
+  <p>
+    Dopo la caduta del regime fascista e la devastazione materiale e morale della Seconda Guerra Mondiale, 
+    l'Italia si trovò di fronte alla necessità di ricostruire da zero le proprie istituzioni democratiche. 
+    Il clima post-bellico era caratterizzato da profonde tensioni sociali, ma anche da un immenso desiderio di rinascita, 
+    libertà e giustizia sociale.
+  </p>
+  
+  <p>
+    Il <strong>2 giugno 1946</strong> rappresentò una vera e propria linea di demarcazione storica. Attraverso un referendum istituzionale, 
+    i cittadini italiani furono chiamati a scegliere tra Monarchia e Repubblica. Per la prima volta nella storia nazionale, 
+    il voto si svolse a <strong>suffragio universale totale</strong>: anche le donne poterono finalmente esercitare il diritto di voto politico, 
+    affluendo in massa ai seggi (circa l'89% delle aventi diritto).
+  </p>
+  
+  <p>
+    Contestualmente al referendum, il popolo elesse i 556 membri dell'<strong>Assemblea Costituente</strong>. Questo organo straordinario 
+    aveva il compito prioritario di redigere la nuova Carta Costituzionale. Al suo interno cooperarono le principali forze politiche dell'epoca 
+    (la Democrazia Cristiana, il Partito Socialista Italiano di Unità Proletaria e il Partito Comunista Italiano), le quali, pur partendo da ideologie 
+    profondamente diverse, seppero trovare un fondamentale compromesso di alto profilo per il bene comune del Paese.
+  </p>
+
+  <h3>Timeline Interattiva della Carta Costituzionale</h3>
+  <p style="font-size: 0.9rem; color: #555; margin-bottom: 10px;"><em>Clicca sulle date per scoprire i dettagli degli eventi:</em></p>
+  
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">2 Giugno 1946</div>
+      <div class="timeline-content">
+        <strong>Il Referendum e il voto alle donne:</strong> L'Italia sceglie la Repubblica con 12.717.923 voti contro i 10.719.284 della Monarchia. Le donne votano per la prima volta a livello nazionale, cambiando per sempre il volto politico del Paese.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">25 Giugno 1946</div>
+      <div class="timeline-content">
+        <strong>Inaugurazione dei lavori:</strong> Si tiene la prima seduta ufficiale dell'Assemblea Costituente a Palazzo Montecitorio. Giuseppe Saragat viene eletto Presidente dell'Assemblea.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">1946 - 1947</div>
+      <div class="timeline-content">
+        <strong>La Commissione dei 75:</strong> Data l'ampiezza dell'Assemblea, viene nominata una commissione ristretta di 75 deputati incaricata di redigere materialmente il progetto della Costituzione, articolato in tre sottocommissioni (diritti dei cittadini, organizzazione costituzionale, rapporti economici e sociali).
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">22 Dicembre 1947</div>
+      <div class="timeline-content">
+        <strong>L'Approvazione:</strong> L'Assemblea Costituente approva il testo definitivo della Costituzione a scrutinio segreto, con una larghissima maggioranza: 453 voti favorevoli e soli 62 contrari.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-date">1 Gennaio 1948</div>
+      <div class="timeline-content">
+        <strong>Entrata in vigore:</strong> La Costituzione Italiana diventa ufficialmente la legge fondamentale dello Stato, firmata dal Capo provvisorio dello Stato Enrico De Nicola, dal Presidente del Consiglio Alcide De Gasperi e dal Presidente dell'Assemblea Umberto Terracini.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Elaborato interdisciplinare sulla Costituzione Italiana, Nilde Iotti e Agenda 2030. By Matteo Forti</p>
+</footer>
+
+<script>
+  const items = document.querySelectorAll('.timeline-item');
+  items.forEach(item => {
+    item.addEventListener('click', () => {
+      item.classList.toggle('active');
+    });
+  });
+</script>
+
+</body>
+</html>
